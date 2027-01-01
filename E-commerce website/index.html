@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopZone - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+<!-- MAIN HEADER -->
+<header class="navbar">
+
+    <a href="#top" class="logo">
+        shopzone<span>.in</span>
+        <small>Everything you need</small>
+    </a>
+
+    <div class="location">
+        <small>Deliver to</small>
+        <strong>📍 India</strong>
+    </div>
+
+    <form class="search-bar" action="#products">
+        <select aria-label="Select category">
+            <option>All</option>
+            <option>Electronics</option>
+            <option>Fashion</option>
+            <option>Home</option>
+        </select>
+
+        <input type="search"
+               placeholder="Search ShopZone products...">
+
+        <button type="submit">🔍</button>
+    </form>
+
+    <a href="#" class="nav-account">
+        <small>Hello, sign in</small>
+        <strong>Account & Lists</strong>
+    </a>
+
+    <a href="#orders" class="nav-account">
+        <small>Returns</small>
+        <strong>& Orders</strong>
+    </a>
+
+    <a href="#products" class="cart">
+        🛒 Cart <span>0</span>
+    </a>
+
+</header>
+
+<!-- SECOND NAVIGATION -->
+<nav class="sub-navbar">
+    <a href="#products">☰ All Categories</a>
+    <a href="#deals">Today's Deals</a>
+    <a href="#products">Electronics</a>
+    <a href="#products">Fashion</a>
+    <a href="#products">Home & Kitchen</a>
+    <a href="#products">Best Sellers</a>
+    <a href="#footer">Customer Service</a>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <p class="hero-tag">WELCOME TO SHOPZONE</p>
+
+        <h1>Discover Amazing Deals<br>
+            Every Single Day!</h1>
+
+        <p>Shop electronics, fashion and everyday essentials.</p>
+
+        <a href="#products" class="hero-btn">
+            Explore Products →
+        </a>
+    </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="container">
+
+    <!-- OFFER MESSAGE -->
+    <div class="offer-banner">
+        🎉 Special Shopping Season!
+        Enjoy exciting deals on your favourite products.
+    </div>
+
+    <!-- CATEGORY SECTION -->
+    <section class="category-section">
+        <h2>Shop By Category</h2>
+
+        <div class="categories">
+
+            <a href="#products" class="category">
+                <span>🎧</span>
+                Electronics
+            </a>
+
+            <a href="#products" class="category">
+                <span>👕</span>
+                Fashion
+            </a>
+
+            <a href="#products" class="category">
+                <span>⌚</span>
+                Watches
+            </a>
+
+            <a href="#products" class="category">
+                <span>🏠</span>
+                Home
+            </a>
+
+            <a href="#products" class="category">
+                <span>📱</span>
+                Mobiles
+            </a>
+
+            <a href="#products" class="category">
+                <span>💻</span>
+                Laptops
+            </a>
+
+        </div>
+    </section>
+
+    <!-- TODAY'S DEALS -->
+    <section class="deals-section" id="deals">
+
+        <div class="section-heading">
+            <div>
+                <h2>🔥 Today's Deals</h2>
+                <p>Limited-time offers on selected products</p>
+            </div>
+
+            <a href="#products">See all deals →</a>
+        </div>
+
+        <div class="deals-grid">
+
+            <div class="deal-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&auto=format&fit=crop"
+                     alt="Headphones">
+
+                <span class="discount">30% OFF</span>
+                <h3>Wireless Headphones</h3>
+                <p>Starting at ₹1,499</p>
+            </div>
+
+            <div class="deal-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&auto=format&fit=crop"
+                     alt="Watch">
+
+                <span class="discount">25% OFF</span>
+                <h3>Premium Watches</h3>
+                <p>Starting at ₹2,299</p>
+            </div>
+
+            <div class="deal-card">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&auto=format&fit=crop"
+                     alt="Laptop">
+
+                <span class="discount">20% OFF</span>
+                <h3>Latest Laptops</h3>
+                <p>Starting at ₹39,999</p>
+            </div>
+
+            <div class="deal-card">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&auto=format&fit=crop"
+                     alt="Smartphone">
+
+                <span class="discount">15% OFF</span>
+                <h3>Smartphones</h3>
+                <p>Starting at ₹12,999</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PRODUCT SECTION -->
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+            <div>
+                <h2>Popular Products</h2>
+                <p>Explore our handpicked collection</p>
+            </div>
+
+            <span class="product-count">12 Products</span>
+        </div>
+
+        <div class="product-grid">
+
+            <!-- PRODUCT 1 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <span class="badge">Best Seller</span>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop"
+                         alt="Wireless Headphones">
+                </div>
+                <div class="product-info">
+                    <h3>Wireless Headphones</h3>
+                    <p class="rating">★★★★★ <span>(1,240)</span></p>
+                    <p class="price">₹1,499 <del>₹2,499</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 2 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <span class="badge">25% OFF</span>
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop"
+                         alt="Smart Watch">
+                </div>
+                <div class="product-info">
+                    <h3>Premium Smart Watch</h3>
+                    <p class="rating">★★★★★ <span>(890)</span></p>
+                    <p class="price">₹2,999 <del>₹3,999</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 3 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <span class="badge">Popular</span>
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&auto=format&fit=crop"
+                         alt="Laptop">
+                </div>
+                <div class="product-info">
+                    <h3>Modern Laptop</h3>
+                    <p class="rating">★★★★☆ <span>(432)</span></p>
+                    <p class="price">₹48,990 <del>₹62,000</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 4 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <span class="badge">20% OFF</span>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop"
+                         alt="Sports Shoes">
+                </div>
+                <div class="product-info">
+                    <h3>Running Sports Shoes</h3>
+                    <p class="rating">★★★★★ <span>(760)</span></p>
+                    <p class="price">₹1,999 <del>₹2,499</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 5 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop"
+                         alt="Smartphone">
+                </div>
+                <div class="product-info">
+                    <h3>Smartphone</h3>
+                    <p class="rating">★★★★☆ <span>(980)</span></p>
+                    <p class="price">₹14,999 <del>₹18,999</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 6 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <span class="badge">Hot Deal</span>
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500&auto=format&fit=crop"
+                         alt="Digital Camera">
+                </div>
+                <div class="product-info">
+                    <h3>Digital Camera</h3>
+                    <p class="rating">★★★★★ <span>(350)</span></p>
+                    <p class="price">₹24,999 <del>₹29,999</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 7 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=500&auto=format&fit=crop"
+                         alt="Headphones">
+                </div>
+                <div class="product-info">
+                    <h3>Premium Headset</h3>
+                    <p class="rating">★★★★☆ <span>(610)</span></p>
+                    <p class="price">₹2,499 <del>₹3,499</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 8 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500&auto=format&fit=crop"
+                         alt="Audio Headphones">
+                </div>
+                <div class="product-info">
+                    <h3>Studio Headphones</h3>
+                    <p class="rating">★★★★★ <span>(220)</span></p>
+                    <p class="price">₹3,499 <del>₹4,499</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 9 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500&auto=format&fit=crop"
+                         alt="Fashion Collection">
+                </div>
+                <div class="product-info">
+                    <h3>Fashion Collection</h3>
+                    <p class="rating">★★★★☆ <span>(410)</span></p>
+                    <p class="price">₹1,299 <del>₹1,999</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 10 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=500&auto=format&fit=crop"
+                         alt="Home Chair">
+                </div>
+                <div class="product-info">
+                    <h3>Modern Home Chair</h3>
+                    <p class="rating">★★★★★ <span>(180)</span></p>
+                    <p class="price">₹4,499 <del>₹5,999</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 11 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500&auto=format&fit=crop"
+                         alt="Camera">
+                </div>
+                <div class="product-info">
+                    <h3>Photography Camera</h3>
+                    <p class="rating">★★★★☆ <span>(290)</span></p>
+                    <p class="price">₹19,999 <del>₹25,999</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- PRODUCT 12 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <span class="badge">New Arrival</span>
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500&auto=format&fit=crop"
+                         alt="Smart Watch">
+                </div>
+                <div class="product-info">
+                    <h3>Fitness Smart Watch</h3>
+                    <p class="rating">★★★★★ <span>(520)</span></p>
+                    <p class="price">₹3,299 <del>₹4,999</del></p>
+                    <p class="delivery">FREE Delivery</p>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- EXTRA PROMOTIONAL BANNER -->
+    <section class="promo-banner">
+        <div>
+            <p>SHOP SMART. SAVE MORE.</p>
+            <h2>Your Favourite Products, All in One Place!</h2>
+            <a href="#products">Start Shopping →</a>
+        </div>
+        <div class="promo-icon">🛍️</div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="footer">
+
+    <a href="#top" class="back-top">Back to Top ↑</a>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>Get to Know Us</h3>
+            <a href="#footer">About ShopZone</a>
+            <a href="#footer">Our Story</a>
+            <a href="#footer">Careers</a>
+            <a href="#footer">Contact Us</a>
+        </div>
+
+        <div>
+            <h3>Connect with Us</h3>
+            <a href="#footer">Facebook</a>
+            <a href="#footer">Instagram</a>
+            <a href="#footer">Twitter</a>
+            <a href="#footer">YouTube</a>
+        </div>
+
+        <div>
+            <h3>Make Money with Us</h3>
+            <a href="#footer">Sell Products</a>
+            <a href="#footer">Affiliate Program</a>
+            <a href="#footer">Advertise Products</a>
+        </div>
+
+        <div>
+            <h3>Let Us Help You</h3>
+            <a href="#footer">Your Account</a>
+            <a href="#orders">Your Orders</a>
+            <a href="#footer">Shipping Information</a>
+            <a href="#footer">Help Centre</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <h2>shopzone<span>.in</span></h2>
+        <p>© 2027 ShopZone. All Rights Reserved.</p>
+        <p>Designed with HTML & CSS | Educational Project</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
